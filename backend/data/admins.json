@@ -1,0 +1,12 @@
+[
+  {
+    "_id": "aa825613-4e54-40c7-bb3b-8e97ab63c91b",
+    "name": "Parthasarathy",
+    "email": "admin@portfolio.dev",
+    "password": "$2a$12$4dogaHCqbZZn7Q.5Em0J7ezE2zbV4u7aGsd5uG5W/2av.ReGjDoE.",
+    "role": "superadmin",
+    "isActive": true,
+    "createdAt": "2026-06-05T15:42:59.106Z",
+    "lastLogin": "2026-12-04T09:54:18.329Z"
+  }
+]
